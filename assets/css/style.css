@@ -370,7 +370,7 @@ figcaption {
   padding: 0 8px;
 }
 
-/* 1. Compact witty portrait (hand-drawn Mt. Fuji) */
+/* 1. Compact witty portrait (hand-drawn Mt. Fuji / penguin) */
 .figure-compact {
   max-width: 390px;
 }
@@ -384,6 +384,82 @@ figcaption {
 
 .figure-compact .photo-frame img {
   border-radius: 3px;
+}
+
+/* 1b. Archival narrow portrait (1900s Geiko print — prevents upscaling) */
+.figure-archival {
+  max-width: 310px;
+}
+
+.figure-archival .photo-frame {
+  padding: 10px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-md);
+}
+
+.figure-archival .photo-frame img {
+  border-radius: 3px;
+}
+
+/* Editorial Bonus Tip Callout */
+.callout-tip {
+  max-width: var(--measure);
+  margin: 32px auto 38px;
+  padding: 20px 24px;
+  background: var(--bg-elevated);
+  border-left: 3px solid var(--accent);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  font-size: 17.5px;
+  line-height: 1.7;
+  color: var(--text);
+}
+
+.callout-tip .callout-label {
+  display: block;
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 6px;
+}
+
+.callout-tip p {
+  margin: 0;
+}
+
+/* Clickable Part 1 <-> Part 2 Continuation Card */
+a.continuation-card {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+a.continuation-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent);
+  box-shadow: var(--shadow-sm);
+}
+
+.part-switch {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--accent);
+  text-decoration: none;
+  padding: 5px 11px;
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  white-space: nowrap;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.part-switch:hover {
+  background: var(--accent);
+  color: #FFFFFF;
 }
 
 /* 2. Centered tall portrait (Mt. Fuji sunset, Hachiko, Nikko autumn branch) */
